@@ -8,5 +8,7 @@
 
 
 #### Post
-1. 게시글 생성
-2. 게시글 삭제
+1. [게시글 생성](https://github.com/Pilot-Server-Dev/pilot_instagram/wiki/Page-(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%83%9D%EC%84%B1))
+2. [게시글 조회](https://github.com/Pilot-Server-Dev/pilot_instagram/wiki/Page-(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%A1%B0%ED%9A%8C))
+3. [게시글 리스트 조회](https://github.com/Pilot-Server-Dev/pilot_instagram/wiki/Page-(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C))
+4. [게시글 삭제](https://github.com/Pilot-Server-Dev/pilot_instagram/wiki/Page-(%EA%B2%8C%EC%8B%9C%EA%B8%80-%EC%82%AD%EC%A0%9C))
